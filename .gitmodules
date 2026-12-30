@@ -1,26 +1,26 @@
 [submodule "abc"]
 	path = abc
-	url = https://github.com/YosysHQ/abc
+	url = https://github.com/yugoelectric112358-rgb/abc.git
 # Don't use paths as names to avoid git archive problems
 [submodule "cxxopts"]
 	path = libs/cxxopts
-	url = https://github.com/jarro2783/cxxopts
+	url = https://github.com/yugoelectric112358-rgb/cxxopts.git
 [submodule "fmt"]
 	path = libs/fmt
-	url = https://github.com/fmtlib/fmt
+	url = https://github.com/yugoelectric112358-rgb/fmt.git
 [submodule "tomlplusplus"]
 	path = libs/tomlplusplus
-	url = https://github.com/marzer/tomlplusplus
+	url = https://github.com/yugoelectric112358-rgb/tomlplusplus.git
 [submodule "boost_regex"]
 	path = libs/boost_regex
-	url = https://github.com/MikePopoloski/regex
+	url = https://github.com/yugoelectric112358-rgb/regex.git
 [submodule "slang"]
 	path = libs/slang
-	url = https://github.com/MikePopoloski/slang
+	url = https://github.com/yugoelectric112358-rgb/slang.git
 [submodule "sv-elab"]
 	path = frontends/slang/lib
-	url = https://github.com/povik/sv-elab
+	url = https://github.com/yugoelectric112358-rgb/sv-elab.git
 [submodule "symfpu"]
 	path = libs/symfpu
-	url = https://github.com/YosysHQ/symfpu
+	url = https://github.com/yugoelectric112358-rgb/symfpu.git
 	branch = floatWithStatusFlags
